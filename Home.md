@@ -1,8 +1,6 @@
 RCWL-0516 is a doppler radar microwave motion sensor module which can act as an alternative to a PIR motion sensor. This git repository is an attempt to collect the rather scant information on this board in one place.
 
-![](https://github.com/jdesbonnet/RCWL-0516/raw/master/images/RCWL-0516-board.jpg)
-
-The unit I have was supplied by IC station (SKU 10630):[http://www.icstation.com/rcwl-0516-microwave-motion-sensor-module-radar-sensor-body-induction-module-100ma-p-10630.html](1)  (Use coupon code 'joeics' for a 15% discount).
+![](https://d1d0qe5lb8izhz.cloudfront.net/media/catalog/product/cache/1/small_image/9df78eab33525d08d6e5fb8d27136e95/1/_/1_16_1.jpg)
 
 Operating frequency: The product specification omits the operating frequncy. I found a carrier at 3.181GHz on my unit using a HackRF One SDR radio (see spectrum plot below). I suspect this frequency will vary from device to device: it would be difficult to have a tight specification with such a simple RF circuit on FR4 PCB.
 
@@ -28,7 +26,7 @@ Schematic
 
 The only schematic I could find is very low resolution and it's hard to make out some of the text. However I've been reverse engineering it and adding my annotations.
 
-![](https://github.com/jdesbonnet/RCWL-0516/raw/master/images/RCWL-0516-schematic-annotated.png)
+![](http://www.elecrow.com/download/RCWL-0516%20schematic.jpg)
 
 There are two parts to this schematic. A microwave frequency transmitter/receiver/mixer and a much lower frequency part based on an IC (marked RCWL-9196) which is very similar to the BISS0001 IC used in PIR motion detectors.
 
